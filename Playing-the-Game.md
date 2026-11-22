@@ -35,6 +35,14 @@ python main.py
 
 The README's [Controls](https://github.com/awindytree/tower-acquisition-guild#controls) section lists them all.
 
+## A home of your own
+A Hunter can buy a place of their own, one at a time:
+- **A house in Bytorsskug**, the dearest, a few streets from the guild hall and the Wayfinder.
+- **A house in Ingenfjel**, out in the village by the stables and the great boga circuit.
+- **A stead along the Towerway**, the cheapest, a short walk west of the city.
+
+A home starts bare. Over time you can add a **bed** (sleep there to heal and mend minor injuries), a **chest** of your own, and **trophy shelves** for any trophy you want to keep. Your home belongs to the city, like the guild stash: when one Hunter is gone, the next moves in.
+
 ## The shape of a career
 1. In **Bytorsskug**, talk to the guild clerk, take a contract or bounty, and stock up.
 2. Walk into **the Wayfinder** in the plaza and choose your three words.
