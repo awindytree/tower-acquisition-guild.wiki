@@ -26,14 +26,30 @@ python main.py
 | `k` | Skills |
 | `q` | Quest log |
 | `x` | Look |
-| `f` | Aim and shoot a bow |
+| `f` | Aim and shoot a bow or crossbow (and wind a crossbow) |
 | `o` | Auto-explore |
 | `t` | Travel to a place you know |
 | `m` | The map |
 | `l` | Message log |
+| `z` | Ready your weapon's technique |
 | `?` | Every key |
 
 The README's [Controls](https://github.com/awindytree/tower-acquisition-guild#controls) section lists them all.
+
+## Weapons and armour
+**Eleven kinds of weapon:** dagger or knife, sword, haft, axe, whip, staff, bow, crossbow, claws or katara, gloves (or bare hands), and polearm. Each has its own skill that grows as you use it (the guild trainer takes you further), and the one you use most becomes your middle name. With practice, each kind learns a technique of its own, and you ready the strongest with `z`.
+
+- **Whips and polearms have reach:** walk toward a creature two cells away in a straight line and you strike it before it reaches you.
+- **Bows and crossbows** shoot with `f`. A crossbow needs winding after each shot. Up close, a bow lets you spring back out of a creature's reach, and a crossbow can slam it back with the stock.
+- **Knives and claws** find the gaps in armour, and arrows are made to pierce it.
+
+**Armour goes by slot:** head, chest and legs, plus the windcatcher. A piece is just what it is; there are no armour classes. What makes it strong is its tier.
+
+**Every weapon and armour piece has a tier,** shown after its name: an "arming sword +4". Each tier makes it a little better, and there's no ceiling. The **smith** raises a piece with materials and a fee, paid only if it works. The higher you go, the more it costs and the likelier it is to fail, and far enough up a failure can ruin the piece altogether. At home you can raise a piece a few tiers yourself, with materials alone.
+
+**Every fifth tier, a piece takes on a trait,** something it does that no other piece quite does: a blade that makes things bleed, a helm that keeps you clear-headed, boots that walk unhurt through ash. A piece never gets the same trait twice, and its traits work while you wear or wield it.
+
+**Materials** come from what you hunt, in five families (hide, bone, chitin, metal, fibre), each in a common, an uncommon and a rare kind. The rarer kinds come from tougher creatures. Each weapon and armour piece is made from two families, and its higher tiers call for the rarer kinds. A **materials pouch** from the supplier carries them without filling your pack.
 
 ## A home of your own
 A Hunter can buy a place of their own, one at a time:
@@ -41,11 +57,18 @@ A Hunter can buy a place of their own, one at a time:
 - **A house in Ingenfjel**, out in the village by the stables and the great boga circuit.
 - **A stead along the Towerway**, the cheapest, a short walk west of the city.
 
-A home starts bare. Over time you can add a **bed** (sleep there to heal and mend minor injuries), a **chest** of your own, and **trophy shelves** for any trophy you want to keep. Your home belongs to the city, like the guild stash: when one Hunter is gone, the next moves in.
+A home starts bare. Over time you can add a **bed** (sleep there to heal and mend minor injuries), a **chest** of your own, and **trophy shelves** for any trophy you want to keep.
+
+A home can also be a small workshop:
+- **The Bytorsskug house** takes a **forge**, for raising weapons and armour, and a **workbench**, for repairing Common artifacts yourself.
+- **The Ingenfjel house** has room for one workbench, which does both jobs.
+- **The stead** has room for neither. Hope you're friends with the smith.
+
+Repairing an artifact at home costs no shards but takes a Pulse, and you need to know what the artifact is first. Your home belongs to the city, like the guild stash: when one Hunter is gone, the next moves in.
 
 ## The shape of a career
 1. In **Bytorsskug**, talk to the guild clerk, take a contract or bounty, and stock up.
 2. Walk into **the Wayfinder** in the plaza and choose your three words.
 3. Find your way through the areas to what you came for, then back to the **trail home** (or use a rope).
-4. Back in the city: take broken artifacts to the **Artificer**, report your field notes, rest, and pay your **dues**.
+4. Back in the city: take broken artifacts to the **Artificer**, report your field notes, have the **smith** work on your gear, rest, and pay your **dues**.
 5. Grow your skills, sit for rank, and go further. When a Hunter falls or retires, the next one carries on in the same city.
