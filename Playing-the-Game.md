@@ -66,6 +66,15 @@ A home can also be a small workshop:
 
 Repairing an artifact at home costs no shards but takes a Pulse, and you need to know what the artifact is first. Your home belongs to the city, like the guild stash: when one Hunter is gone, the next moves in.
 
+## Out in the miasma
+**Named creatures.** Now and then you'll meet a creature the Guild knows by name: "Idred the Venomous", or with a second mark, "Armoured Idred the Venomous". The Guild names them from Hunters' reports, and the marks mean what they say. They're worth more experience, and their bodies have their own place on the trophy wall.
+
+**Faints.** A hunt starts with no faint in hand. Each new area you reach marks the way back and earns one, up to your limit. Fall without one, and that Hunter's story is over.
+
+**Maps.** The same words always lead to the same place, so the Guild can keep maps. Scout a place properly (go into every area and see at least half of it all told), then report it to the clerk with your field notes. Once the Guild has built its **Cartographer's Study**, the cartographer at his window off the front hall draws maps from those reports and sells them for around a hundred shards. A map shows the whole place every time you go there. The Guild's reports outlast you; your maps don't.
+
+**Recovery contracts.** When a Hunter doesn't come back, their pack is still out there. The Guild posts contracts to bring it home: packs of your own fallen Hunters, of Hunters of the hall, and of Hunters you never met. Bring a pack home and its owner is remembered in the Hall of Hunters. Not everything survives out there: the shards do (and the Guild takes its dues on them), about half the materials, and each weapon, armour piece and artifact about half the time. Nothing else makes it. What does goes into the guild stash for whoever comes after.
+
 ## The shape of a career
 1. In **Bytorsskug**, talk to the guild clerk, take a contract or bounty, and stock up.
 2. Walk into **the Wayfinder** in the plaza and choose your three words.
