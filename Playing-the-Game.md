@@ -78,6 +78,9 @@ Repairing an artifact at home costs no shards but takes a Pulse, and you need to
 ## The shape of a career
 1. In **Bytorsskug**, talk to the guild clerk, take a contract or bounty, and stock up.
 2. Walk into **the Wayfinder** in the plaza and choose your three words.
-3. Find your way through the areas to what you came for, then back to the **trail home** (or use a rope).
-4. Back in the city: take broken artifacts to the **Artificer**, report your field notes, have the **smith** work on your gear, rest, and pay your **dues**.
-5. Grow your skills, sit for rank, and go further. When a Hunter falls or retires, the next one carries on in the same city.
+3. Find your way through the areas to what you came for, then back to the **trail home** (or use a rope). It brings you out at the edge of the Brisering, on the side that matches the place's land: the Wayfinder can't bring you back.
+4. **Walk home** to Bytorsskug (travel-to, `t`, takes you to a gate). Bleeding and poison keep working on the road, and Hunters have died out there.
+5. **Report to the guild clerk:** a contract isn't done until the clerk hears it.
+6. In the city: take broken artifacts to the **Artificer**, report your field notes, have the **smith** work on your gear, and pay your **dues**.
+7. **Rest.** Every hunt leaves you owing rest, about a Reckon. Each day that passes pays some of it, and a bed pays faster: the Guild's bunks, then a home of your own (the stead, Ingenfjel, then the Bytorsskug house). At the Wayfinder you can rest off what's left, or set out weary: the more you owe, the worse it goes, and setting out with most of a Reckon still owed is very nearly a death sentence.
+8. Grow your skills, sit for rank, and go further. When a Hunter falls or retires, the next one carries on in the same city.
