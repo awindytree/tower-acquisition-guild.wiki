@@ -30,4 +30,4 @@ The [[The Wayfinder]] in Bytorsskug's plaza has a strange hum to it.
 ## Windcatchers and shards
 A **windcatcher** stores Jodebris, so a Hunter can carry it into the miasma to power their artifacts. A windcatcher is itself an artifact, and **rare**: an Artificer may sell a low-end one at a high price, and better ones are found on dangerous hunts. Out in the miasma its Jodebris drains, slowly, as time passes. A careless Hunter can run dry before getting home.
 
-Money on the Overland is counted in **shards**. Today shards are coins, but they were originally **pieces of windcatcher glass**.
+Money on the Overland is counted in **shards**. Shards are coins now, but they were originally **pieces of windcatcher glass**.

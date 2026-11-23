@@ -7,12 +7,12 @@ A traveller chooses **three words**, and the words decide where they're sent:
 
 1. **A danger word:** how dangerous the place is, and how many areas deep.
 2. **A land word:** what kind of land it is (caves, ruins, forest, mountains, plains, grassland, marsh, and lands that change from one area to the next).
-3. **A feature word:** a twist: daylight or darkness, more creatures or fewer, a creature that turns up far more often, richer finds, and much else.
+3. **A feature word:** a twist: light or darkness, more creatures or fewer, a creature that turns up far more often, richer finds, and much else.
 
 They're written in brackets: **[Hungry][Tangled][Victory Lap]**.
 
 ## One way
-**The Wayfinder can send a traveller out, but it can't bring them back.** Hunters come back out of the miasma at **the edge of the Brisering** and make their own way home to Bytorsskug, a few days' walk.
+**The Wayfinder can send a traveller out, but it can't bring them back.** Hunters come back out of the miasma at **the edge of the Brisering** and make their own way home to Bytorsskug, a few Pulses' walk.
 
 How a Wayfinder works is deep institutional artificer knowledge: only master artificers could even begin to guess at its mechanisms. Their best guess is that it sends a traveller out along the Chorus Winds, and that coming back, the winds only carry them as far as they blow: to the edge of the Brisering.
 
