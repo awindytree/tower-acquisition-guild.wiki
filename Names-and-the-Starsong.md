@@ -9,10 +9,12 @@ The Starsong has **no voiced "v" sound**, only the unvoiced **f**. (That's why t
 A full name has three parts: **given name, middle name and surname**.
 
 - **The given name** is the person's own.
-- **The middle name** is **occupational**: the main way they make a living. An artificer who earns most at the workshop from repairs might be *Ydrig **Repairer** Tinkerforge*.
+- **The middle name** is **occupational**: the main way they make a living. An artificer who earns most at the workshop from repairs might be *Ydrig **Repairer** Tinkerforge*. Duties on the side don't change it: an angler who also runs her guild's fishing contests is still an Angler.
 - **The surname** is the person's **faction or organisation**. It doesn't make a family of them; it says who they work with, the way a porter who works for an outfit named Bridges might be "Sam Porter Bridges". *Tinkerforge* is that artificer's faction.
 
-**Every Hunter belongs to the Tower Acquisition Guild, so every Hunter's surname is Hunters.** A Hunter's middle name comes from the weapon they use most: a swordswoman might be *Emla **Fencer** Hunters*, an archer *Ylfa **Archer** Hunters*.
+**Every Hunter belongs to the Tower Acquisition Guild, so every Hunter's surname is Hunters.** A Hunter's middle name, like anyone's, is how they make their living. For most Hunters that's the weapon they use most: a swordswoman might be *Emla **Fencer** Hunters*, an archer *Ylfa **Archer** Hunters*. A Hunter who earns most of their income from fishing rather than hunts would be called something like *Joden **Angler** Hunters*.
+
+The members of **the Watermen and Anglers' Guild** take the surname **Waters**.
 
 ## Given names
 Given names follow a sound pattern. Sounds come in classes:

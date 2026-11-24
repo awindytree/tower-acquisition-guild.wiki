@@ -27,6 +27,8 @@ python main.py
 | `q` | Quest log |
 | `x` | Look |
 | `f` | Aim and shoot a bow or crossbow (and wind a crossbow) |
+| `r` | Fish: cast a line (with a rod and bait) |
+| `p` | The Angler's Log |
 | `o` | Auto-explore |
 | `t` | Travel to a place you know |
 | `m` | The map |
@@ -49,7 +51,7 @@ The README's [Controls](https://github.com/awindytree/tower-acquisition-guild#co
 
 **Every fifth tier, a piece takes on a trait,** something it does that no other piece quite does: a blade that makes things bleed, a helm that keeps you clear-headed, boots that walk unhurt through ash. A piece never gets the same trait twice, and its traits work while you wear or wield it.
 
-**Materials** come from what you hunt, in five families (hide, bone, chitin, metal, fibre), each in a common, an uncommon and a rare kind. The rarer kinds come from tougher creatures. Each weapon and armour piece is made from two families, and its higher tiers call for the rarer kinds. A **materials pouch** from the supplier carries them without filling your pack.
+**Materials** come from what you hunt, in five families (hide, bone, chitin, metal, fibre), each in a common, an uncommon and a rare kind. The rarer kinds come from tougher creatures. A sixth family, **scale**, comes from fish (see Fishing). Each weapon and armour piece is made from two families, and its higher tiers call for the rarer kinds. A **materials pouch** from the supplier carries them without filling your pack.
 
 ## A home of your own
 A Hunter can buy a place of their own, one at a time:
@@ -65,6 +67,33 @@ A home can also be a small workshop:
 - **The stead** has room for neither. Hope you're friends with the smith.
 
 Repairing an artifact at home costs no shards but takes a Pulse, and you need to know what the artifact is first. Your home belongs to the city, like the guild stash: when one Hunter is gone, the next moves in.
+
+## Fishing
+Fishing is common on the Overland, and the **Watermen and Anglers' Guild** looks after those who live by it. Its **tackleman** sells tackle and bait, buys fish, and trains **Angling**.
+
+**Where.** The city river, and the Brisering's river, lakes and ponds. Each lake is its own water with its own fish, and some fish live only on one side of Myligast, only in some lakes, only on certain Pulses, or only in the holidays between the Duels. Many feed only in the light or only in the dark, so the same lake holds different fish in the Light Duel and the Dark. What you keep is gone from that water until it recovers, and a water fished hard bites slowly.
+
+**How.**
+- **Cast** with `r`, at water within your rod's reach. A longer cast lands in deeper water.
+- **Wait** for a bite (`.`) and **strike** (Enter) when the float goes under: a turn or two, no more.
+- **Fight it.** Each turn, reel it in, hold it, give it line, or steer it away from snags. Too much strain snaps the line; too little and the hook falls out. With practice in **Angling** you learn to read what a fish is about to do.
+- **Landed:** keep it, let it go, or gut it there.
+
+**Tackle** has slots of its own in the equipment window: **rod**, **reel**, **line**, **hook**, and a **float or sinker**. Only a rod is needed to start. A heavier line holds bigger fish but wary ones see it; a hook should suit the fish's mouth; a float gives you longer to strike, and without a sinker your bait never reaches deep water. Tackle has tiers and traits like any gear, and the tackleman raises it. A **tackle box** carries your baits and lures without filling your pack.
+
+**The miasma's waters** can be fished too, but they are their own thing. The fish there are wrong, the creatures nearby hear a splash, and some catches pull back hard enough to drag a Hunter into the water. A gutted miasma fish may hold something it swallowed: shards, a broken Tower Artifact, or a bottle with a scrap of writing in it.
+
+**What a catch is for.**
+- **Sell it** by weight to the tackleman, or to the Guild's **fishmonger**, who pays better.
+- **Gut it** (as you land it, or `u` on one in your pack) for fillets, scales, eel skin, bone, and now and then a pearlstone. Scales, skin and pearlstone are the **scale** family of materials, worked into line and floats. Nobody eats miasma fish.
+- **Cook it** at a Brisering camp: grilled fish, fish stew, fish broth.
+- **Hand it in** for a "fresh catch wanted" request on the notice board.
+
+**Collections.** The **Angler's Log** (`p`) keeps every kind you've hooked, caught, and come to know. Land every kind a water holds and the Guild rewards you. The tackleman keeps the Guild's **record book**, and a new heaviest pays. A few waters hold a fish the anglers know **by name**; each can be caught only once, ever. A home can have a **fish tank**.
+
+**Contests.** The Guild holds a fishing contest in the holidays after each Duel, and a smaller weigh-in through the first Cycle of each Reckon: one kind of fish at one water, heaviest wins, against the Guild's anglers and your fellow Hunters. The Guild's angler on the riverbank by the tackle shop keeps the book.
+
+**A living.** A Hunter's middle name follows their living: when more than half of your last 1,000 shards came from fishing, you're an **Angler**; when they came from hunting, it's the weapon you use most.
 
 ## Out in the miasma
 **Named creatures.** Now and then you'll meet a creature the Guild knows by name: "Idred the Venomous", or with a second mark, "Armoured Idred the Venomous". The Guild names them from Hunters' reports, and the marks mean what they say. They're worth more experience, and their bodies have their own place on the trophy wall.
