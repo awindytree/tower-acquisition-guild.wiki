@@ -20,6 +20,9 @@ An irregular wall with towers encloses the city. A river enters from the west an
 ## The river and the Watermen
 Fishing is common on the Overland, and **fish is a staple** in Bytorsskug. The city's fishers and boatmen belong to **the Watermen and Anglers' Guild**, whose members take the surname **Waters**. Its **tackleman** sells rods, line, bait and lures.
 
+## The boga stables
+By the Towerway gate stand the city's **boga stables**. Anyone can sleep in the straw there for nothing, and Hunters home from the miasma often do.
+
 ## The gates
 Bytorsskug has four gates, each opening onto its own part of the Brisering:
 - **The Tower Gate** (north), toward the northern mountains and, beyond them, Myligast.
