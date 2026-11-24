@@ -26,6 +26,8 @@ The Guild lives on **dues**: on the first Pulse of each Judgment, every Hunter o
 ## Rank
 Hunters **earn a rank, then sit for it** at the clerk, for a fee. Rank decides **how dangerous a place** a Hunter may be sent to, and brings privileges.
 
+The ranks, lowest first: **Initiate**, **Apprentice**, **Journeyman**, **Veteran** and **Master Hunter**. Every Hunter starts as an Initiate.
+
 ## The Guild's works
 The Guild improves its hall as it sees fit, paid for by dues, and Hunters may pay into whatever improvement they like. A plaque in the hall names who paid. Among the works: a **dormitory**, a stash room, a quartermaster, a training corner, an infirmary, an archive wing, an armoury, and a **Wayfinder study**.
 
